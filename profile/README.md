@@ -2,6 +2,7 @@
 ## AI is the true mirror of you
 
 * Seas are rough; AI currents are fast and strong
+* Enterprise Architect it the Navigator on that Business Ship
 * Architecture is context. For humans.
 
 ---
