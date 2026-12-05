@@ -12,3 +12,8 @@
 **Measure AI by what it returns**
 
 © [Resilient ROI Ltd.](https://resilientroi.com/) | London, UK
+
+```
+© 2026 All rights reserved. Resilient ROI Ltd, UK.
+Registered in England and Wales. Company no. 17415109. Registered office: 36 Ludlow Avenue, Luton, England, LU1 3RW.
+```
