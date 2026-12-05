@@ -1,5 +1,5 @@
 
-## AI is the true mirror of you
+## AI is the true mirror of your Business
 
 * Seas are rough; AI currents are fast and strong
 * Enterprise Architect it the Navigator on that Business Ship
