@@ -11,4 +11,4 @@
 
 **Measure AI by what it returns**
 
-© Resilient ROI Ltd. | London, UK
+© [Resilient ROI Ltd.](https://resilientroi.com/) | London, UK
